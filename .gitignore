@@ -6,9 +6,10 @@ airflow/
 logs/
 
 keys/
-data/raw.json
-data/raw_copy.json
+
+data/*.csv
+data/*.parquet
 
 .env
-
 *.db
+
