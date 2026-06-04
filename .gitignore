@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+airflow/
+logs/
+
+keys/
+data/raw.json
+data/raw_copy.json
+
+.env
+
+*.db
